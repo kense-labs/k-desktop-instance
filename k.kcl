@@ -1,6 +1,6 @@
 package {
     name = "desktop_instance"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1329 K 单实例协调 (用户界面 / 桌面应用)"
