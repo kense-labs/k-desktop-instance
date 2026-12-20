@@ -1,6 +1,6 @@
 # k-desktop-instance
 
-K1329 · 单实例协调 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1329 · 单实例协调 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 桌面应用单实例互斥锁与租约接管协调器，在主实例存活时将二次启动转交主实例并禁止双主共存。
 
@@ -11,7 +11,7 @@ K1329 · 单实例协调 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import desktop_instance;`：
 
 ```sh
-k add kense-labs/k-desktop-instance --version "^0.1.0"
+k add kense-labs/k-desktop-instance --version "^0.1.1"
 k lock
 k audit
 ```
