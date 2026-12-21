@@ -16,14 +16,14 @@ struct AcquireResult {
     owner_pid:  i64  = 0,
 }
 
-fn instance_diagnostic(rc: i64) -> const u8[:] {
+inline fn instance_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_pid_or_ttl"; }
     if rc == 2 { return "primary_instance_already_running"; }
     return "unknown_error";
 }
 
-fn acquire_instance(lock: InstanceLock&, pid: i64, now_s: i64, ttl_s: i64) -> AcquireResult {
+inline fn acquire_instance(lock: InstanceLock&, pid: i64, now_s: i64, ttl_s: i64) -> AcquireResult {
     if pid <= 0 || now_s < 0 || ttl_s <= 0 {
         return AcquireResult { ok: false, rc: 1, .. };
     }
